@@ -184,7 +184,7 @@ test("hatırlatma: doğuşa 5 dk kala bir kez atılır, tur değişince silinir"
   assert.equal(reminders.length, 1);
   assert.match(reminders[0].body.content, /⏰ \*\*Gartua\*\*/);
 
-  setUntil(env, GARTUA, Date.now() + 720 * MIN);
+  setUntil(env, GARTUA, Date.now() + 660 * MIN);
   await runCron(env);
   const del = calls.filter((c) => c.method === "DELETE");
   assert.equal(del.length, 1);
@@ -233,7 +233,7 @@ test("buton: yetkili basınca boss kesilir ve tablo yerinde güncellenir (type 7
   assert.equal(payload.type, 7);
   assert.match(payload.data.embeds[0].description, /Gartua/);
   const g = JSON.parse(env.TIMERS.m.get("state")).bosses[GARTUA];
-  assert.ok(Math.abs(g.until - (Date.now() + 720 * MIN)) <= MIN);
+  assert.ok(Math.abs(g.until - (Date.now() + 660 * MIN)) <= MIN);
   assert.equal(g.updatedBy, "ali");
 });
 

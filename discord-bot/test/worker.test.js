@@ -208,7 +208,7 @@ test("POST /discord: doğru imzalı PING {type:1} döner", async () => {
   assert.deepEqual(body, { type: 1 });
 });
 
-test("/kes (yönetici): Gartua sayacı ~720 dk sonrasına kurulur", async () => {
+test("/kes (yönetici): Gartua sayacı ~660 dk sonrasına kurulur", async () => {
   const keyPair = await makeKeyPair();
   const env = makeEnv(keyPair.publicKeyHex);
   const body = commandBody("kes", [{ name: "boss", value: "Immortal Gartua" }], "8");
@@ -223,8 +223,8 @@ test("/kes (yönetici): Gartua sayacı ~720 dk sonrasına kurulur", async () => 
   assert.ok(gartua, "Gartua kaydı dönmeli");
   const diff = gartua.until - Date.now();
   assert.ok(
-    Math.abs(diff - 720 * MIN) <= MIN,
-    `Gartua until ~720 dk sonrası olmalı, fark: ${Math.round(diff / MIN)} dk`,
+    Math.abs(diff - 660 * MIN) <= MIN,
+    `Gartua until ~660 dk sonrası olmalı, fark: ${Math.round(diff / MIN)} dk`,
   );
 });
 

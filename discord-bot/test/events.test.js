@@ -80,7 +80,7 @@ test("etkinlik: sayaç değişince eskisi silinir, yenisi açılır", async () =
   await runCron(env);
 
   const state = JSON.parse(env.TIMERS.m.get("state"));
-  const newUntil = Date.now() + 720 * MIN;
+  const newUntil = Date.now() + 660 * MIN;
   state.bosses["Immortal Gartua"].until = newUntil;
   env.TIMERS.m.set("state", JSON.stringify(state));
   await runCron(env);

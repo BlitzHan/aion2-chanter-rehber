@@ -210,7 +210,7 @@ yapar (sadece yetkililer basabilir) ve tabloyu anında günceller.
 ## 9a. Otomatik döngü
 
 Boss doğduktan `killSec` saniye sonra (Gartua/Lagta 20, Kashapa/Dartan 35) kesilmiş sayılır ve
-sayaç kendiliğinden bir sonraki doğuşa kurulur: Gartua/Lagta 12 saat,
+sayaç kendiliğinden bir sonraki doğuşa kurulur: Gartua/Lagta 11 saat,
 Dartan/Kashapa 6 saat sonra. Kimse bakmasa da döngü sürer.
 
 - Gerçek kesiliş saati farklıysa `/kes` ya da `/sure` ile düzelt; döngü oradan devam eder.

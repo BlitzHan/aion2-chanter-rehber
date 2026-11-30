@@ -29,7 +29,7 @@ test("döngü: Gartua doğuştan 20 sn geçince kesilmiş sayılır, sayaç yeni
   const env = { TIMERS: fakeKV({ bosses: { "Immortal Gartua": { until, announced: true } }, updatedAt: 1 }) };
   await runCron(env);
   const g = stateOf(env)["Immortal Gartua"];
-  assert.equal(g.until, until + 20_000 + 720 * MIN);
+  assert.equal(g.until, until + 20_000 + 660 * MIN);
   assert.equal(g.announced, false);
   assert.match(g.updatedBy, /otomatik/);
 });
@@ -58,11 +58,11 @@ test("döngü: sıfırlanmış (bilinmeyen) boss döngüye girmez", async () => 
   assert.deepEqual(stateOf(env), {});
 });
 
-test("döngü: Lagta 20 sn, Gartua'dan bağımsız 12 saatlik tura kurulur", async () => {
+test("döngü: Lagta 20 sn, Gartua'dan bağımsız 11 saatlik tura kurulur", async () => {
   const until = Date.now() - 25_000;
   const env = { TIMERS: fakeKV({ bosses: { "High Commander Lagta (Altgard)": { until } }, updatedAt: 1 }) };
   await runCron(env);
-  assert.equal(stateOf(env)["High Commander Lagta (Altgard)"].until, until + 20_000 + 720 * MIN);
+  assert.equal(stateOf(env)["High Commander Lagta (Altgard)"].until, until + 20_000 + 660 * MIN);
 });
 
 test("döngü: Kashapa doğuştan 35 sn geçince kesilmiş sayılır", async () => {
@@ -79,5 +79,5 @@ test("döngü: AUTO_KILL_SEC doluysa boss sürelerini ezer", async () => {
     TIMERS: fakeKV({ bosses: { "High Commander Lagta (Altgard)": { until } }, updatedAt: 1 }),
   };
   await runCron(env);
-  assert.equal(stateOf(env)["High Commander Lagta (Altgard)"].until, until + 10 * MIN + 720 * MIN);
+  assert.equal(stateOf(env)["High Commander Lagta (Altgard)"].until, until + 10 * MIN + 660 * MIN);
 });

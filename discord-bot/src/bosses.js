@@ -16,7 +16,7 @@ export const BOSSES = [
     name: "Immortal Gartua",
     short: "Gartua",
     map: "Altgard",
-    respawnMin: 720,
+    respawnMin: 660,
     killSec: 20,
   },
   {
@@ -24,7 +24,7 @@ export const BOSSES = [
     name: "High Commander Lagta (Altgard)",
     short: "Lagta",
     map: "Altgard",
-    respawnMin: 720,
+    respawnMin: 660,
     killSec: 20,
   },
   {

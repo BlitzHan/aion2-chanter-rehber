@@ -8,7 +8,7 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "register": "node scripts/register-commands.mjs",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.js",
     "tail": "wrangler tail",
     "check": "node --check src/index.js && node --check src/commands.js && node --check src/bosses.js && node --check scripts/register-commands.mjs"
   },
