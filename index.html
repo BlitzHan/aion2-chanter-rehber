@@ -678,6 +678,54 @@ a.boss-discord:hover{color:var(--gold)}
 .scp.key .scpl{color:var(--lgold)}
 .scp.skip{opacity:.5}
 @media (max-width:760px){.scgrid{grid-template-columns:1fr;padding:12px}.scr{grid-template-columns:64px 1fr}.tiles.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* ariel daevanion panosu */
+.arl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;padding:14px;align-items:start}
+.arl-board{background:#05070a;border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.arl-head{display:flex;align-items:center;gap:10px}
+.arl-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#1b1404;display:grid;place-items:center;font-weight:900;font-size:13px}
+.arl-n.alt{background:var(--green);color:#06210f;font-size:11px}
+.arl-t{font-weight:800;font-size:16px;line-height:1.2}
+.arl-s{color:var(--muted);font-size:12.5px}
+.arl-p{margin-left:auto;text-align:right;white-space:nowrap}
+.arl-p b{display:block;font-size:22px;line-height:1;color:var(--gold)}
+.arl-p span{font-size:11.5px;color:var(--dim)}
+.arl-img{aspect-ratio:840/942;height:min(calc(100svh - 340px),520px);min-height:260px;max-width:100%;margin:0 auto;border-radius:8px;overflow:hidden}
+.arl-img img{width:100%;height:100%;object-fit:contain;display:block}
+.arl-d{margin:0;font-size:13.5px}
+.arl-d b{color:var(--gold)}
+.arl-nav{display:flex;gap:8px}
+.arl-nav button{flex:none;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:700}
+.arl-nav button.grow{flex:1}
+.arl-nav button:hover:not(:disabled){border-color:#5d4a1c;color:var(--gold)}
+.arl-nav button:disabled{opacity:.4;cursor:default}
+.arl-side{display:flex;flex-direction:column;gap:10px}
+.arl-steps{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel2)}
+.arl-steps li+li{border-top:1px solid var(--line)}
+.arl-steps button{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:6px 12px;cursor:pointer}
+.arl-steps button:hover{background:#ffffff08}
+.arl-steps button.on{background:#2a241288;box-shadow:inset 3px 0 0 var(--gold)}
+.arl-steps .k{font-weight:900;color:var(--gold)}
+.arl-steps button.done .k{color:var(--green)}
+.arl-steps .w b{display:block;font-weight:700}
+.arl-steps .w span{font-size:12px;color:var(--muted)}
+.arl-steps .v{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+.arl-bar{position:relative;height:9px;border-radius:5px;background:#1b212b;overflow:hidden;margin:6px 0 4px}
+.arl-bar i{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.arl-bar .now{width:51.72%;background:#1f4a3a}
+.arl-bar .sp{background:var(--gold);transition:width .3s}
+.arl-row{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.arl-row b{color:var(--gold)}
+.arl-box{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.arl-exp{width:100%;border-collapse:collapse;font-size:13px}
+.arl-exp td{padding:5px 0;border-bottom:1px solid var(--line)}
+.arl-exp tr:last-child td{border-bottom:0}
+.arl-exp td:last-child{text-align:right;font-weight:800;color:var(--gold)}
+.arl-thumbs{display:flex;gap:8px;overflow-x:auto;padding:0 14px 14px;scroll-snap-type:x mandatory}
+.arl-thumbs button{flex:0 0 104px;scroll-snap-align:start;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:4px;cursor:pointer;font-size:11.5px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.arl-thumbs button.on{border-color:var(--gold);color:var(--gold)}
+.arl-thumbs img{width:100%;border-radius:5px;display:block}
+@media (max-width:860px){.arl{grid-template-columns:1fr}.arl-img{height:auto;width:min(100%,540px)}}
+@media (prefers-reduced-motion:reduce){.arl-bar .sp{transition:none}}
 </style>
 </head>
 <body>
@@ -693,6 +741,7 @@ a.boss-discord:hover{color:var(--gold)}
     <button data-tab="hb">HEALER BUILD</button>
     <button data-tab="cb">CLERIC BUILD</button>
     <button data-tab="sc">SIFIRDAN CLERIC</button>
+    <button data-tab="ar">ARIEL PANOSU</button>
     <button data-tab="g">45+ Yol haritası</button>
     <button data-tab="jb">45+ Kontrol listesi</button>
     <button data-tab="lv">Levo</button>
@@ -706,6 +755,7 @@ a.boss-discord:hover{color:var(--gold)}
     <div id="hb" hidden></div>
     <div id="cb" hidden></div>
     <div id="sc" hidden></div>
+    <div id="ar" hidden></div>
     <div id="g" hidden></div>
     <div id="jb" hidden></div>
     <div id="lv" hidden></div>
@@ -2816,13 +2866,68 @@ function renderSc() {
     </div>`;
 }
 
+const AR_MAIN = [
+  { k: "1", t: "PvE Damage Boost", s: "çekirdek, başlangıcın üstü", p: 13, img: "s1", d: "Başlangıç noktasından <b>yukarı</b> çık, üstteki PvE Damage Boost çekirdeğini al." },
+  { k: "2", t: "PvE Damage Boost", s: "çekirdek, sol üst", p: 26, img: "s2", d: "Üst sıradan sola ilerle, <b>sol üst köşedeki</b> çekirdeği al." },
+  { k: "3", t: "Boss Damage Boost ×2", s: "her yanda bir", p: 42, img: "s3", d: "Biri solda, biri sağda iki <b>Boss Damage Boost</b> düğümü." },
+  { k: "4", t: "PvE Damage Boost ×2", s: "alttaki iki çekirdek", p: 68, img: "s4", d: "Ortadan aşağı in, <b>alttaki iki</b> çekirdeği al. 68'de PvE hasarının <b>%6'sı tamam</b>." },
+  { k: "5", t: "Boss Damage Boost ×2", s: "son iki düğüm", p: 84, img: "s5", d: "Kalan <b>iki Boss Damage Boost</b>. 84'te boss hasarının <b>%4'ü tamam</b>." },
+  { k: "6", t: "Crit ×4", s: "dört crit düğümü", p: 96, img: "s6", d: "Rotanın yakınındaki <b>dört Crit</b> düğümü." },
+  { k: "7", t: "PvE Damage Tolerance ×3", s: "üç çekirdek", p: 116, img: "s7", d: "<b>Sağ üst, sol orta ve sol alt</b> PvE Damage Tolerance çekirdekleri." },
+  { k: "8", t: "Attack ×4", s: "rotaya değenler", p: 120, img: "s8", d: "Rotana <b>değen dört Attack</b> düğümü. Tam <b>120</b>, şu anki sınır." }
+];
+const AR_ALT = [AR_MAIN[0], AR_MAIN[1],
+  { k: "2+", t: "PvE Damage Tolerance ×4", s: "2. adımdan sonra, Crit yok", p: 80, img: "alt", d: "Boss'tan önce sen ölüyorsan: 2. adımdan sonra <b>dört PvE Damage Tolerance çekirdeğinin hepsini</b> al, <b>Crit'i atla</b>. Kalan puanı ana rotadaki gibi boss ve PvE hasarına harca." }
+];
+let arAlt = false, arI = 0;
+
+function renderAr() {
+  const R = arAlt ? AR_ALT : AR_MAIN, s = R[arI], last = arI === R.length - 1;
+  $("ar").innerHTML = `
+    <div class="card" id="ar-rota"><h2>ARIEL DAEVANION PANOSU <span class="seg" style="margin-left:8px"><button data-arroute="0" class="${arAlt ? "" : "on"}">Ana rota</button><button data-arroute="1" class="pvp${arAlt ? " on" : ""}">Boss'tan önce ölüyorsan</button></span><span class="r">Tüm sınıflar · 0 → 120 puan</span></h2>
+      <div class="arl">
+        <div class="arl-board">
+          <div class="arl-head">
+            <div class="arl-n${s.img === "alt" ? " alt" : ""}">${s.k}</div>
+            <div><div class="arl-t">${s.t}</div><div class="arl-s">${s.s}</div></div>
+            <div class="arl-p"><b>${s.p}</b><span>harcanan</span></div>
+          </div>
+          <div class="arl-img"><img src="icons/ariel/${s.img}.jpg" alt="Ariel panosu, ${s.k}. adım: ${s.t}"></div>
+          <p class="arl-d">${s.d}</p>
+          <div class="arl-nav">
+            <button data-arstep="${arI - 1}"${arI === 0 ? " disabled" : ""}>← Önceki</button>
+            <button class="grow" data-arstep="${arI + 1}"${last ? " disabled" : ""}>${last ? "Rota bitti" : "Sonraki adım →"}</button>
+          </div>
+        </div>
+        <div class="arl-side">
+          <ol class="arl-steps">${R.map((r, i) => `<li><button data-arstep="${i}" class="${i === arI ? "on" : i < arI ? "done" : ""}"><span class="k">${r.k}</span><span class="w"><b>${r.t}</b><span>${r.s}</span></span><span class="v">${r.p}</span></button></li>`).join("")}</ol>
+          <div class="arl-box">
+            <div class="arl-row"><span>Harcanan puan</span><span><b>${s.p}</b> / 232</span></div>
+            <div class="arl-bar"><i class="now"></i><i class="sp" style="width:${(s.p / 232 * 100).toFixed(2)}%"></i></div>
+            <div class="arl-row"><span>Yeşil bölge: şu an kazanılabilen 120</span><span>${120 - s.p > 0 ? (120 - s.p) + " puan kaldı" : "120 doldu"}</span></div>
+          </div>
+          <div class="arl-box">
+            <table class="arl-exp">
+              <tr><td>Krao Cave</td><td>30</td></tr><tr><td>Draupnir</td><td>30</td></tr>
+              <tr><td>Urugugu Canyon</td><td>30</td></tr><tr><td>Vakron Sky Island</td><td>30</td></tr>
+              <tr><td>Dört Hard Expedition toplamı <span class="muted">(100 fragment = 1 puan)</span></td><td>120</td></tr>
+            </table>
+          </div>
+          <div class="tipbox"><b>Mantık:</b> önce PvE hasar, sonra boss hasarı; ardından crit, dayanıklılık ve rotaya değen attack. Pano 232 puan, şu an en fazla 120 alınabiliyor. <b>120'den sonra:</b> 4. Tolerance çekirdeği, Boss Tolerance ×4, gerisi.</div>
+        </div>
+      </div>
+      <div class="arl-thumbs">${R.map((r, i) => `<button data-arstep="${i}" class="${i === arI ? "on" : ""}"><img src="icons/ariel/${r.img}.jpg" alt="" loading="lazy"><span>${r.k}. ${r.t} · ${r.p}</span></button>`).join("")}</div>
+    </div>`;
+}
+
 function render() {
   document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
-  ["mb", "hb", "cb", "sc", "g", "jb", "lv", "boss"].forEach(k => $(k).hidden = tab !== k);
+  ["mb", "hb", "cb", "sc", "ar", "g", "jb", "lv", "boss"].forEach(k => $(k).hidden = tab !== k);
   if (tab === "mb") renderMb();
   else if (tab === "hb") renderHb();
   else if (tab === "cb") renderCb();
   else if (tab === "sc") renderSc();
+  else if (tab === "ar") renderAr();
   else if (tab === "g") renderG();
   else if (tab === "jb") renderJb();
   else if (tab === "lv") { renderLv(); bindLvEvents(); }
@@ -2867,6 +2972,10 @@ document.addEventListener("click", e => {
     else if (ba.dataset.bossact === "clearall") clearAllBosses();
     return;
   }
+  const ars = e.target.closest("[data-arstep]");
+  if (ars) { const R = arAlt ? AR_ALT : AR_MAIN; arI = Math.max(0, Math.min(R.length - 1, +ars.dataset.arstep)); renderAr(); return; }
+  const arr = e.target.closest("[data-arroute]");
+  if (arr) { arAlt = arr.dataset.arroute === "1"; arI = arAlt ? 2 : 0; renderAr(); return; }
   if (e.target.id === "bossAddBtn") { addBoss(); return; }
   const tb = e.target.closest("[data-tab]");
   if (tb) { tab = tb.dataset.tab; history.replaceState(null, "", "#" + tab); render(); window.scrollTo(0, 0); }
@@ -2892,6 +3001,13 @@ document.addEventListener("input", e => {
   }
 });
 
+document.addEventListener("keydown", e => {
+  if (tab !== "ar" || e.target.closest("input,textarea,select")) return;
+  const R = arAlt ? AR_ALT : AR_MAIN;
+  if (e.key === "ArrowRight" && arI < R.length - 1) { arI++; renderAr(); }
+  if (e.key === "ArrowLeft" && arI > 0) { arI--; renderAr(); }
+});
+
 setInterval(tickBoss, 1000);
 if (bossGlobalConfigured()) {
   loadBossGlobal(true);
@@ -2902,7 +3018,7 @@ if (bossGlobalConfigured()) {
 Promise.all([fetch("skills.json").then(r => r.json()), fetch("daevanion.json").then(r => r.json())]).then(([d, dv]) => {
   SK = d; DVJ = dv;
   const h = location.hash.slice(1);
-  if (["mb", "hb", "cb", "sc", "g", "jb", "lv", "boss"].includes(h)) tab = h;
+  if (["mb", "hb", "cb", "sc", "ar", "g", "jb", "lv", "boss"].includes(h)) tab = h;
   render();
   if (h.startsWith("mb-")) { const t = $(h); if (t) t.scrollIntoView(); }
 });
