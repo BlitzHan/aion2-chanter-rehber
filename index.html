@@ -726,6 +726,57 @@ a.boss-discord:hover{color:var(--gold)}
 .arl-thumbs img{width:100%;border-radius:5px;display:block}
 @media (max-width:860px){.arl{grid-template-columns:1fr}.arl-img{height:auto;width:min(100%,540px)}}
 @media (prefers-reduced-motion:reduce){.arl-bar .sp{transition:none}}
+/* abyss 3 saat: chanter pve / pvp */
+#ab{--acc:var(--gold)}
+#ab.pvp{--acc:var(--red)}
+#ab .abx-facts{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 0}
+#ab .abx-facts b{color:var(--green)}
+#ab .abx-slots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:14px}
+#ab .abx-slot{position:relative;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+#ab .abx-slot .k{position:absolute;top:6px;left:9px;font-weight:900;font-size:12px;color:var(--dim)}
+#ab .abx-slot img{width:64px;height:64px;border-radius:10px;border:2px solid var(--line2)}
+#ab .abx-slot b{font-size:13.5px;line-height:1.2}
+#ab .abx-slot span{font-size:12px;color:var(--muted);line-height:1.35}
+#ab .abx-slot.swap{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 9%,var(--panel2))}
+#ab .abx-slot.swap img{border-color:var(--acc)}
+#ab .abx-slot .tag2{position:absolute;top:6px;right:6px;font-size:10.5px;font-weight:800;background:var(--acc);color:#1b1404;border-radius:5px;padding:0 6px;line-height:17px}
+#ab .abx-lvbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 14px;border-bottom:1px solid var(--line)}
+#ab .abx-lvbar>b{font-size:13px}
+#ab .abx-lvbar p{margin:0;font-size:12.5px;color:var(--muted);flex:1 1 280px}
+#ab .abx-lvsel{display:inline-flex;gap:4px;flex-wrap:wrap}
+#ab .abx-lvsel button{min-width:46px;min-height:30px;padding:0 8px;border-radius:7px;border:1px solid var(--line);background:var(--panel2);color:var(--muted);font-weight:700;font-size:12.5px;cursor:pointer}
+#ab .abx-lvsel button small{font-weight:600;margin-left:3px;opacity:.75}
+#ab .abx-lvsel button.on{background:var(--acc);border-color:var(--acc);color:#1b1404}
+#ab .abx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px;padding:14px}
+#ab .abx-sk{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+#ab .abx-sk.skip{opacity:.7}
+#ab .abx-skh{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+#ab .abx-rk{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-weight:900;font-size:12px}
+#ab .abx-skh img{width:40px;height:40px;border-radius:8px;border:1px solid var(--line2);flex:none}
+#ab .abx-skh b{display:block;font-size:14.5px}
+#ab .abx-skh span{font-size:12px;color:var(--muted)}
+#ab .abx-fly{margin-left:auto;flex:none;font-size:10.5px;font-weight:800;background:var(--green);color:#06210f;border-radius:5px;padding:0 6px;line-height:17px}
+#ab .abx-opts{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+#ab .abx-opts li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:12.5px;padding:4px 8px;border-radius:6px;color:var(--dim)}
+#ab .abx-opts li .n{font-weight:900;text-align:center;border:1px solid var(--line);border-radius:5px;line-height:18px;min-height:20px}
+#ab .abx-opts li .n.x{border-color:transparent}
+#ab .abx-opts li .lv{font-size:11px;white-space:nowrap}
+#ab .abx-opts li.on{background:color-mix(in srgb,var(--acc) 13%,transparent);color:var(--text)}
+#ab .abx-opts li.on .n{background:var(--acc);border-color:var(--acc);color:#1b1404}
+#ab .abx-opts li.on .lv{color:var(--acc)}
+#ab .abx-lvrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px;font-size:12px;color:var(--muted)}
+#ab .abx-why{margin:6px 0 0;font-size:12px;color:var(--muted)}
+#ab .abx-combo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;padding:14px}
+#ab .abx-step{display:flex;flex-direction:column;align-items:center;gap:4px;width:84px;text-align:center;font-size:11.5px;color:var(--muted)}
+#ab .abx-step img,#ab .abx-step .pre{width:48px;height:48px;border-radius:9px;border:1px solid var(--line2)}
+#ab .abx-step .pre{border:1px dashed var(--red);display:grid;place-items:center;font-weight:900;font-size:18px;color:var(--red)}
+#ab .abx-step b{color:var(--text);font-size:12px;line-height:1.2}
+#ab .abx-arw{color:var(--acc);font-weight:900;font-size:18px}
+#ab .abx-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+#ab .abx-two ul{margin:0;padding:12px 14px 12px 30px;font-size:13px}
+#ab .abx-two li{margin:3px 0}
+@media (max-width:760px){#ab .abx-slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:420px){#ab .abx-slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -742,6 +793,7 @@ a.boss-discord:hover{color:var(--gold)}
     <button data-tab="cb">CLERIC BUILD</button>
     <button data-tab="sc">SIFIRDAN CLERIC</button>
     <button data-tab="ar">ARIEL PANOSU</button>
+    <button data-tab="ab">ABYSS 3 SAAT</button>
     <button data-tab="g">45+ Yol haritası</button>
     <button data-tab="jb">45+ Kontrol listesi</button>
     <button data-tab="lv">Levo</button>
@@ -756,6 +808,7 @@ a.boss-discord:hover{color:var(--gold)}
     <div id="cb" hidden></div>
     <div id="sc" hidden></div>
     <div id="ar" hidden></div>
+    <div id="ab" hidden></div>
     <div id="g" hidden></div>
     <div id="jb" hidden></div>
     <div id="lv" hidden></div>
@@ -2920,14 +2973,137 @@ function renderAr() {
     </div>`;
 }
 
+const AB_IC = {
+  um:["ICON_CH_SKILL_019","Undefeated Mantra"], pots:["ICON_CH_SKILL_025","Power of the Storm"], mw:["ICON_CH_SKILL_033","Marchutan's Wrath"],
+  gb:["ICON_CH_SKILL_GuardianBlessing","Guardian Blessing"], fb:["ICON_CH_SKILL_043","Fracturing Blow"], fd:["ICON_CH_SKILL_FocusedDefense","Focused Defense"],
+  dc:["ICON_CH_SKILL_010","Dark Crush"], on:["ICON_CH_SKILL_001","Onslaught"], ss:["ICON_CH_SKILL_029","Spinning Strike"],
+  ic:["ICON_CH_SKILL_006","Impactful Crush"], rs:["ICON_CH_SKILL_009","Rushing Smash"], tc:["ICON_CH_SKILL_021","Tremor Crush"],
+  rc:["ICON_CH_SKILL_013","Recuperation"], wb:["ICON_CH_SKILL_008","Wave Blow"], hw:["ICON_CH_SKILL_015","Heat Wave Blow"], df:["ICON_CH_SKILL_Defiance","Defiance"],
+  ib:["ICON_CH_SKILL_004","Incandescent Blow"], gr:["ICON_CH_SKILL_030","Gust Rampage"]
+};
+const abImg = k => `<img src="icons/${AB_IC[k][0]}.webp" alt="${AB_IC[k][1]}">`;
+const AB_STIG = {
+  um:"PvE hasar ve direnç +%10,5, PvP +%5,25. Uzmanlıkla kritik, isabet, double.",
+  pots:"10 sn %20 savaş hızı ve %20 cooldown azalması. 20'de +%20 saldırı.",
+  mw:"Dark Crush'ı 3 sn açar. %50 ihtimalle 3 sn sersemletme, gelen heal −%70.",
+  gb:"Maks can +%5,4 ve anında can. +%10 durum etkisi direnci.",
+  fb:"Hedefin savunması 5 sn −%30. Exposed ve kritik vuruş.",
+  fd:"Garanti blok, blok hasar azaltma +%100. Hareket ederken kullanılır."
+};
+const AB_BAR = {
+  pve:{order:["um","pots","mw","gb","fb"], swap:"pots", note:"<b>5. yuva Fracturing Blow:</b> savunmayı %30 düşürür, kalabalık mob'u daha hızlı eritirsin. Alternatif: elit mob'lar için Obliterate."},
+  pvp:{order:["um","mw","fb","fd","gb"], swap:"fd", note:"<b>PvE setinden farkı:</b> Power of the Storm çıkar, Focused Defense girer. Guardian Blessing'in +%10 durum direnci sersemletme ve mühüre karşı korur."}
+};
+const AB_SK = {
+  dc:{t:"Ana hasar, 20 m", o:["%0,7 can emme","Impact durumundaki hedefe ek hasar","Vuruşta kritik","Piercing Strike zinciri","Dark Crush cooldown'u kalkar"]},
+  on:{t:"Yakın alan hasarı", o:["+%20 MP geri kazanım","%0,7 can emme","Vuruşta +%50 Multi-Hit","Vuruşta Spinning Strike cooldown −1 sn","Storm Chain zinciri"]},
+  ss:{t:"20 m, 4 hedef", o:["−5 sn cooldown","+%10 heal gücü (en çok %20)","Az hedefte +%20'ye kadar hasar","%40 ihtimalle 3 sn mühür","Blok/kaçınmayı yok sayar (25 Kasım yamasında değişti)"]},
+  ib:{t:"4 m, 4 hedef", o:["−%20 MP harcama","Kullanırken +200 blok","Az hedefte +%12'ye kadar hasar","Bursting Blow'da rakibe −200 isabet (3 sn)","Blok/kaçınmayı yok sayar (25 Kasım yamasında değişti)"]},
+  ic:{t:"20 m, %60 sersemletme", o:["Alan hasarına döner","Sersemletme +1 sn","Hareket ederken kullanılır","+%30 skill hızı","+%20 sersemletme ihtimali"]},
+  rs:{t:"Hedefe atılır, 4 hedef", o:["Hedefin Impact direnci −%20 (5 sn)","Şarjlı olur, +%200'e kadar hasar","%50 ihtimalle Heat Wave Blow tetikler","Düşman ölünce cooldown sıfırlanır","Blok/kaçınmayı yok sayar, Multi-Hit"]},
+  tc:{t:"10 m, uçarken sersemletir", fly:true, o:["Vuruşta 300 stamina","+10 m menzil","Vuruşta +%50 Multi-Hit","Surging Strike zinciri","+%25 sersemletme ihtimali"]},
+  wb:{t:"Sersemlemiş hedefi yere düşürür", o:["Vuruşta Multi-Hit","+6 m menzil","Yere düşürme +1 sn","Hedefin hasarı −%15 PvE / −%7,5 PvP (10 sn)","−5 sn cooldown"]},
+  hw:{t:"4 m, 4 hedef, mühür", o:["%40 ihtimalle 3 sn sersemletme","+%20 mühür ihtimali","Çok hedefte +%20'ye kadar hasar","Blok/kaçınmayı yok sayar, Multi-Hit","Blokta %25 cooldown sıfırlama"]},
+  rc:{t:"Parti iyileştirme", o:["+1 ardışık kullanım, HoT 2 kez yığılır","2 debuff'a kadar temizler","+4 sn iyileştirme","+%5 can","−3 sn cooldown"]},
+  df:{t:"Kontrol kırar, Tenacity", o:["Crushing Strike zinciri","1.000 stamina","Kullanınca %10 can","Tenacity +2 sn","Tenacity'de +%50 PvE / +%25 PvP hasar direnci"]},
+  gr:{t:"Sendelemiş hedefe vurur", o:["%5 can emme","120 MP","Hareket ederken kullanılır","Vuruşta Multi-Hit","Vuruşta tüm cooldown'lar −1 sn"]}
+};
+// kart sırası = önem sırası; dizi = seçenek önceliği (ilk üçü 1-2-3, sonrakiler yedek)
+const AB_PICKS = {
+  pve:[
+    ["dc",[5,4,3,2,1],"Cooldown'suz + zincir: farmın ana hasarı. 8'de kritik ile başla."],
+    ["on",[3,4,5,2,1],"Multi-Hit ve Spinning Strike'ı sık açar."],
+    ["ss",[1,3,2,4,5],"Kısa cooldown ve tek başına iyileşme desteği."],
+    ["rs",[4,3,5,1,2],"Öldürünce cooldown sıfırlanır; paketten pakete atla."],
+    ["ib",[3,1,2,4,5],"Az hedefte ek hasar, MP tasarrufu. 5. seçenek yamada değişti."],
+    ["ic",[3,1,4,5,2],"Hareket ederken kullanım, alan sersemletme, hız."],
+    ["hw",[3,4,5,1,2],"Pakette ek hasar ve Multi-Hit."],
+    ["tc",[3,4,2,1,5],"Multi-Hit ve Surging Strike zinciri hasar katar."],
+    ["rc",[2,4,5,1,3],"Debuff temizle, daha çok can, daha sık kullan."],
+    ["wb",[1,5,4,3,2],"Multi-Hit, kısa cooldown, mob hasarını kırar."],
+    ["df",[3,5,4,2,1],"Kurtulunca can; 16'dan sonra +%50 PvE direnç."],
+    ["gr",[5,4,2,1,3],"Puan ayırma, 1'de kalsın. Açıksa cooldown −1 sn al."]
+  ],
+  pvp:[
+    ["ic",[2,5,3,4,1],"Daha uzun ve daha garanti sersemletme, kaçarken de atılır."],
+    ["tc",[5,2,4,3,1],"Uçan rakibi 20 m'den sersemletir; Abyss'te en değerli skill."],
+    ["wb",[3,5,4,2,1],"Yere düşürme +1 sn, kısa cooldown, rakibin hasarını kırar."],
+    ["dc",[2,5,4,3,1],"Sersemlemiş hedefe ek hasar, cooldown'suz."],
+    ["df",[3,4,5,2,1],"Kurtulunca can, uzun Tenacity, PvP direnci."],
+    ["hw",[1,2,4,5,3],"Sersemletme ve mühür zinciri."],
+    ["ss",[4,1,3,2,5],"%40 mühür, kısa cooldown, tek hedefe ek hasar."],
+    ["on",[4,2,5,3,1],"Spinning Strike'ı (mühür) daha sık açar, can emer."],
+    ["rc",[2,1,5,4,3],"Debuff temizle, art arda kullan."],
+    ["rs",[1,3,5,4,2],"Rakibin Impact direncini düşürür: sersemletmeler daha çok tutar."],
+    ["ib",[2,4,3,1,5],"Kullanırken +200 blok, rakibe −200 isabet."],
+    ["gr",[1,3,4,2,5],"Sendelemiş hedef az olur, düşük öncelik."]
+  ]
+};
+const AB_LV = [8,8,8,12,16], AB_LVS = [8,12,16,20];
+const abAct = (r, L) => r.filter(i => AB_LV[i - 1] <= L).slice(0, L >= 20 ? 3 : 2);
+const AB_COMBO = [["pre","Rakip Defiance'ı harcar"],["ic"],["dc"],["tc"],["wb"],["hw"],["mw"],["fb"],["dc","Burst"]];
+let abMode = "pve", abAll = 20;
+const abCard = { pve:{}, pvp:{} };
+
+function renderAb() {
+  const pvp = abMode === "pvp", B = AB_BAR[abMode];
+  $("ab").classList.toggle("pvp", pvp);
+  const slots = B.order.map((k, i) => `<div class="abx-slot${k === B.swap ? " swap" : ""}"><span class="k">${i + 1}</span>${k === B.swap ? `<span class="tag2">${pvp ? "PvP'ye özel" : "PvE'ye özel"}</span>` : ""}${abImg(k)}<b>${AB_IC[k][1]}</b><span>${AB_STIG[k]}</span></div>`).join("");
+  const specs = AB_PICKS[abMode].map(([k, r, why], ci) => {
+    const s = AB_SK[k], L = abCard[abMode][k] || abAll, on = abAct(r, L);
+    return `<div class="abx-sk${k === "gr" ? " skip" : ""}"><div class="abx-skh"><span class="abx-rk" title="Önem sırası">${ci + 1}</span>${abImg(k)}<div><b>${AB_IC[k][1]}</b><span>${s.t}</span></div>${s.fly ? `<span class="abx-fly">uçarken</span>` : ""}</div>
+      <ol class="abx-opts">${s.o.map((t, i) => { const pr = r.indexOf(i + 1) + 1; return `<li class="${on.includes(i + 1) ? "on" : ""}"><span class="n${pr > 3 ? " x" : ""}">${pr <= 3 ? pr : ""}</span><span>${t}</span><span class="lv">${AB_LV[i]}. sv</span></li>`; }).join("")}</ol>
+      <div class="abx-lvrow">Seviye: <span class="abx-lvsel">${AB_LVS.map(l => `<button data-abk="${k}" data-ablv="${l}" class="${l === L ? "on" : ""}">${l}</button>`).join("")}</span></div>
+      <p class="abx-why">${why}</p></div>`;
+  }).join("");
+  const combo = AB_COMBO.map(([k, lab], i) => (i ? `<span class="abx-arw">›</span>` : "") +
+    (k === "pre" ? `<div class="abx-step"><div class="pre">!</div><b>${lab}</b></div>` : `<div class="abx-step">${abImg(k)}<b>${lab || AB_IC[k][1]}</b></div>`)).join("");
+
+  $("ab").innerHTML = `
+    <div class="card"><h2>ABYSS 3 SAAT · CHANTER <span class="seg" style="margin-left:8px"><button data-abmode="pve" class="${pvp ? "" : "on"}">PvE · farm</button><button data-abmode="pvp" class="pvp${pvp ? " on" : ""}">PvP · arena</button></span><span class="r">Chaotic Outer Reshanta</span></h2>
+      <div class="abx-facts">
+        <span class="pill">Haftalık <b>3 saat</b>, Çarşamba sıfırlanır</span>
+        <span class="pill">Abyss'te tüm skiller <b>20</b>: her skillde <b>3 uzmanlık</b></span>
+        <span class="pill">Ekipman ve +basma <b>sayılmaz</b></span>
+        <span class="pill">Mob Abyss Puanı <b>3 kat</b> (16–17 Aralık bakımına kadar)</span>
+        <span class="pill">PvP Abyss Puanı <b>yarıya</b> düşük</span>
+      </div>
+      <div class="abx-slots">${slots}</div>
+      <div class="foot">${B.note}</div>
+    </div>
+
+    <div class="card"><h2>UZMANLIKLAR · 12 SKILL <span class="r">Kartlar önem sırasıyla, seçenekler oyundaki sırayla</span></h2>
+      <div class="abx-lvbar"><b>Skill seviyem:</b><span class="abx-lvsel">${AB_LVS.map(L => `<button data-aball="${L}" class="${abAll === L ? "on" : ""}">${L}${L === 20 ? "<small>Abyss</small>" : ""}</button>`).join("")}</span>
+        <p><b>1-2-3</b> önem sırası. Skill 8–19 arası 2, 20'de 3 uzmanlık aktif. Arenada her kartın altından kendi seviyeni seç; o seviyede takman gerekenler yanar.</p></div>
+      <div class="abx-grid">${specs}</div>
+    </div>
+
+    ${pvp ? `<div class="card"><h2>PVP KOMBOSU <span class="r">Rakip Defiance'ı harcamadan zincire başlama</span></h2>
+      <div class="abx-combo">${combo}</div>
+      <div class="foot">Dark Crush, Impactful Crush ve Marchutan's Wrath sonrası 2–3 saniyeliğine açılır. Wave Blow yalnız sersemlemiş hedefe vurur ve 3 saniye yere düşürür. Rakip uçuyorsa sersemletmeyi Tremor Crush ile aç.</div>
+    </div>` : ""}
+
+    <div class="abx-two">
+      <div class="card"><h2>ABYSS'E GİRMEDEN</h2><ul>
+        <li>İki stigma setini de hazırla; bölge içinde değiştirilip değiştirilemediği belli değil.</li>
+        <li>Setler arasında tek fark: <b>Power of the Storm ↔ Focused Defense</b>. Diğer dördü iki sette de var, sadece sırası farklı.</li>
+        <li>Sprint Mantra alma: Abyss'te savaşın çoğu uçarak geçiyor, uçarken etkisi yok.</li></ul></div>
+      <div class="card"><h2>BÖLGEDE</h2><ul>
+        <li>Asıl iş farm: mob puanı 3 kat, PvP puanı yarım.</li>
+        <li>Saldırı gelirse PvP setine geç, önce Defiance'ını sakla.</li>
+        <li>Ek süre: Outer Abyss Rift Stone, her biri +1 saat.</li></ul></div>
+    </div>`;
+}
+
 function render() {
   document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
-  ["mb", "hb", "cb", "sc", "ar", "g", "jb", "lv", "boss"].forEach(k => $(k).hidden = tab !== k);
+  ["mb", "hb", "cb", "sc", "ar", "ab", "g", "jb", "lv", "boss"].forEach(k => $(k).hidden = tab !== k);
   if (tab === "mb") renderMb();
   else if (tab === "hb") renderHb();
   else if (tab === "cb") renderCb();
   else if (tab === "sc") renderSc();
   else if (tab === "ar") renderAr();
+  else if (tab === "ab") renderAb();
   else if (tab === "g") renderG();
   else if (tab === "jb") renderJb();
   else if (tab === "lv") { renderLv(); bindLvEvents(); }
@@ -2972,6 +3148,12 @@ document.addEventListener("click", e => {
     else if (ba.dataset.bossact === "clearall") clearAllBosses();
     return;
   }
+  const abm = e.target.closest("[data-abmode]");
+  if (abm) { abMode = abm.dataset.abmode; renderAb(); return; }
+  const aba = e.target.closest("[data-aball]");
+  if (aba) { abAll = +aba.dataset.aball; abCard.pve = {}; abCard.pvp = {}; renderAb(); return; }
+  const abl = e.target.closest("[data-ablv]");
+  if (abl) { abCard[abMode][abl.dataset.abk] = +abl.dataset.ablv; renderAb(); return; }
   const ars = e.target.closest("[data-arstep]");
   if (ars) { const R = arAlt ? AR_ALT : AR_MAIN; arI = Math.max(0, Math.min(R.length - 1, +ars.dataset.arstep)); renderAr(); return; }
   const arr = e.target.closest("[data-arroute]");
@@ -3018,7 +3200,7 @@ if (bossGlobalConfigured()) {
 Promise.all([fetch("skills.json").then(r => r.json()), fetch("daevanion.json").then(r => r.json())]).then(([d, dv]) => {
   SK = d; DVJ = dv;
   const h = location.hash.slice(1);
-  if (["mb", "hb", "cb", "sc", "ar", "g", "jb", "lv", "boss"].includes(h)) tab = h;
+  if (["mb", "hb", "cb", "sc", "ar", "ab", "g", "jb", "lv", "boss"].includes(h)) tab = h;
   render();
   if (h.startsWith("mb-")) { const t = $(h); if (t) t.scrollIntoView(); }
 });

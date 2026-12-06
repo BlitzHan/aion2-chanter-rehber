@@ -17,6 +17,7 @@ Aion 2 Chanter için Türkçe build sayfası: https://blitzhan.github.io/aion2-c
   - Altyazı: [`altyazilar/sifirdan-cleric.tr.srt`](altyazilar/sifirdan-cleric.tr.srt) · düz metin: [`altyazilar/sifirdan-cleric.tr.txt`](altyazilar/sifirdan-cleric.tr.txt)
   - Skill açıklamaları, açılış seviyeleri ve uzmanlık metinleri: aion2.gg (istemci 2026-11-05), aion2builds.com
 - **ARIEL PANOSU** sekmesi: Ariel Daevanion panosu (tüm sınıflar) 0 → 120 puan, 8 adım pano görselleriyle; "boss'tan önce ölüyorsan" alternatif rotası.
+- **ABYSS 3 SAAT** sekmesi: Chaotic Outer Reshanta (haftalık 3 saat, tüm skiller 20) için Chanter PvE ve PvP 5'li stigma barı, 12 skillin 1-2-3 sıralı uzmanlıkları (arena için seviye 8/12/16/20 seçimi) ve PvP kombosu.
 - **45+ Yol haritası**: Eldarin Prince, [Aion 2'de level 45 sonrası ne yapılır?](https://www.youtube.com/watch?v=TrMU8aBkEK0)
 - **45+ Kontrol listesi**: jackzback, [45 sonrası yapmanız ve yapmamanız gerekenler](https://www.youtube.com/watch?v=DqEfqeMVCn0)
 - **Levo**: LEVO, [Bugüne kadar gördüğünüz bütün hesapları unutun](https://www.youtube.com/watch?v=73-aa29R0GA) (Chanter build düzeltme yayını): Arcana yol haritası (4. kademe, craft yalnız Chalice of Vigor), Genus Insight kilitleme eşikleri ve pet sırası, makro, stigma ve uzmanlık düzeltmeleri, ucuz silah transferi
